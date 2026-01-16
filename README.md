@@ -1,16 +1,45 @@
-# React + Vite
+# Khan-Tech 2.0
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-2.0-blueviolet.svg)](https://github.com/YourUsername/Khan-Tech-2.0)
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 About The Project
 
-## React Compiler
+**Khan-Tech 2.0** is an **AI-powered web development IDE** designed to supercharge coding workflows.  
+It provides **intelligent code suggestions**, **real-time debugging**, and **floating AI insights**, making development faster, smarter, and more efficient for modern web developers.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+> "Code Faster. Build Better. With Khan-Tech."
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Key Features
+
+- **AI-Powered Code Completion:** Get smart suggestions that adapt to your coding style.
+- **Real-Time Debugging:** Identify and fix errors instantly without slowing down your workflow.
+- **Floating AI Insights:** Contextual tips and insights to improve your code quality.
+- **Multiple Tabs Support:** Work with multiple files like `App.jsx`, `Navbar.jsx`, and `Hero.jsx` seamlessly.
+- **Custom IDE Themes:** Sleek dark and gradient themes for a modern development experience.
+- **Responsive Design:** Perfectly optimized for all screen sizes.
+- **Instant Live Preview:** See changes in real-time without refreshing.
+- **Clipboard & Copy Support:** Copy code snippets instantly.
+- **Interactive Buttons:** "Start Coding" sends direct WhatsApp messages and engages users immediately.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, Tailwind CSS, Lucide Icons  
+- **AI Integration:** Smart code suggestion engine (custom AI logic)  
+- **Syntax Highlighting:** React Syntax Highlighter (`nightOwl` theme)  
+- **Deployment:** Vercel  
+
+---
+
+## 💻 Getting Started
+
+### 1. Clone the repository
+```bash
+git clone https://github.com/YourUsername/Khan-Tech-2.0.git
+cd Khan-Tech-2.0
